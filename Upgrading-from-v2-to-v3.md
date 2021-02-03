@@ -12,15 +12,17 @@ These new individual accessories give much finer control over the state of your 
 
 The downside to these new accessories is that your current automations will likely need to be redone to use the new individual accessories appropriately.
 
-## Rest Light Accessories
+## Other Breaking Changes
+ * Removed the `showAsSwitch` option for Rest lights.  Their primary service is now a switch so hopefully this option will no longer be needed
+ * Removed `alwaysRainbow` option.  May bring this back in the future if there is interest
+
+## Rest Light Accessory Config Changes
 
 For users with the Rest (Bluetooth) light, the config for these lights has changed significantly.  Previously, Rest lights were configured as individual accessories with lots of options needed to control them.  These lights will now be configured via the HatchBabyRest _platform_ and only require a `name` and `macAddress`.
 
+The plugin will automatically update your config file to move these lights.  On your first restart after updating, you will likely receive an error that says `The requested accessory 'HatchBabyRest' was not registered by any plugin`.  This is expected, and will go away if you restart homebridge again.
+
 NOTE:  All automations connected to Rest lights will be lost in this transition.  This is unfortunate, but the new controls available for these lights should hopefully be worth it.
-
-### Easiest Transition
-
-The easiest way to transition these accessories is to grab the `name` and `macAddress` and then enter them into the `Rest Lights` section of the settings for this plugin in [`homebridge-config-ui-x`](https://www.npmjs.com/package/homebridge-config-ui-x)
 
 ### Sample Accessory Config (Old)
 
