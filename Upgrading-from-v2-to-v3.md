@@ -16,6 +16,7 @@ The downside to these new accessories is that your current automations will like
 
 For users with the Rest (Bluetooth) light, the config for these lights has changed significantly.  Previously, Rest lights were configured as individual accessories with lots of options needed to control them.  These lights will now be configured via the HatchBabyRest _platform_ and only require a `name` and `macAddress`.
 
+NOTE:  All automations connected to Rest lights will be lost in this transition.  This is unfortunate, but the new controls available for these lights should hopefully be worth it.
 
 ### Easiest Transition
 
